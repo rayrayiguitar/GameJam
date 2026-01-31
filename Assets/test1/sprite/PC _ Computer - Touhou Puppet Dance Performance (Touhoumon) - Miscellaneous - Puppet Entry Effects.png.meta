@@ -1,0 +1,4765 @@
+fileFormatVersion: 2
+guid: 89b71ab203a29c04690f40911bc24496
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7312583575483993224
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_0
+  - first:
+      213: 4882250154683934071
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_1
+  - first:
+      213: 6736634883192231354
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_2
+  - first:
+      213: 4038456246876002875
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_3
+  - first:
+      213: -305125198594245556
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_4
+  - first:
+      213: -8432869157497836498
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_5
+  - first:
+      213: 1461334883583152020
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_6
+  - first:
+      213: -4382799999975842457
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_7
+  - first:
+      213: -7096644264116643130
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_8
+  - first:
+      213: -267244568600607328
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_9
+  - first:
+      213: -8067715911082676775
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_10
+  - first:
+      213: 1969223067731374965
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_11
+  - first:
+      213: 7758454133369362048
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_12
+  - first:
+      213: -1867371856681924800
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_13
+  - first:
+      213: -3765839840454204462
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_14
+  - first:
+      213: 7444642727740991955
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_15
+  - first:
+      213: -4215982156551641084
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_16
+  - first:
+      213: -8443521936725333972
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_17
+  - first:
+      213: -7345847209691522938
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_18
+  - first:
+      213: 7465279509438644710
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_19
+  - first:
+      213: -8325412861486301274
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_20
+  - first:
+      213: 8904966970339575717
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_21
+  - first:
+      213: -3668911314204039770
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_22
+  - first:
+      213: 3768618292586433548
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_23
+  - first:
+      213: 1745480996865920785
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_24
+  - first:
+      213: -4294982390710310329
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_25
+  - first:
+      213: 3139993148473167644
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_26
+  - first:
+      213: 4747282517980855520
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_27
+  - first:
+      213: -8559807303351435152
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_28
+  - first:
+      213: 4739417283834671056
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_29
+  - first:
+      213: 2068631767448569739
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_30
+  - first:
+      213: 6186753174673978840
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_31
+  - first:
+      213: 3054987847088039760
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_32
+  - first:
+      213: 3309306437898382366
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_33
+  - first:
+      213: 1682259685260483624
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_34
+  - first:
+      213: 3741057267957082643
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_35
+  - first:
+      213: 1631220392017662882
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_36
+  - first:
+      213: -3381647208366176602
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_37
+  - first:
+      213: -3656777834115447825
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_38
+  - first:
+      213: -2403023151754198991
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_39
+  - first:
+      213: 5512487003727086248
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_40
+  - first:
+      213: 2309630869258093886
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_41
+  - first:
+      213: 7434139140823077168
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_42
+  - first:
+      213: -8442880956985847580
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_43
+  - first:
+      213: 4897918957285570667
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_44
+  - first:
+      213: -238326955703779078
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_45
+  - first:
+      213: -6879126303177660234
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_46
+  - first:
+      213: -2979922307444641633
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_47
+  - first:
+      213: 6525706683330483798
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_48
+  - first:
+      213: 2505899257465158350
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_49
+  - first:
+      213: -7171191770913331599
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_50
+  - first:
+      213: 7425652345827797687
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_51
+  - first:
+      213: 8178150974984493512
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_52
+  - first:
+      213: -4717479731405055267
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_53
+  - first:
+      213: 8587763879183093024
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_54
+  - first:
+      213: 5141217725065377949
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_55
+  - first:
+      213: -6501877622146824412
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_56
+  - first:
+      213: 4680012071037328871
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_57
+  - first:
+      213: 3379998941652176422
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_58
+  - first:
+      213: -9097941270325352660
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_59
+  - first:
+      213: 4998576961523236789
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_60
+  - first:
+      213: 2432207295842472645
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_61
+  - first:
+      213: -5866780937467475194
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_62
+  - first:
+      213: -9075497941653286332
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_63
+  - first:
+      213: -3331116054496728821
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_64
+  - first:
+      213: 7066018421723789674
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_65
+  - first:
+      213: 433184495444815653
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_66
+  - first:
+      213: 6402888053174326192
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_67
+  - first:
+      213: 3628938606304403446
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_68
+  - first:
+      213: -5932141875019730174
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_69
+  - first:
+      213: -1919805901963084258
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_70
+  - first:
+      213: -1387689084932926091
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_71
+  - first:
+      213: 6664698732117743461
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_72
+  - first:
+      213: 1415765634217873090
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_73
+  - first:
+      213: 1538298695187120461
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_74
+  - first:
+      213: 8140204389988723486
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_75
+  - first:
+      213: -919822144173660716
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_76
+  - first:
+      213: -7893745170205944772
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_77
+  - first:
+      213: 2314512819042296867
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_78
+  - first:
+      213: -7487548374621582433
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_79
+  - first:
+      213: 6206687017958316695
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_80
+  - first:
+      213: 7831678074899797048
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_81
+  - first:
+      213: 8576068893472699682
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_82
+  - first:
+      213: 984557125665543979
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_83
+  - first:
+      213: 5481112678573616887
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_84
+  - first:
+      213: 171423376622193383
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_85
+  - first:
+      213: -6278405598982059211
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_86
+  - first:
+      213: 64418467986388657
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_87
+  - first:
+      213: 7245422574110114031
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_88
+  - first:
+      213: 4540019354185851359
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_89
+  - first:
+      213: -6117663967310798445
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_90
+  - first:
+      213: 3919328466242966935
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_91
+  - first:
+      213: 4787901092362929612
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_92
+  - first:
+      213: 3983869817810971076
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_93
+  - first:
+      213: -3704506798115342070
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_94
+  - first:
+      213: 4180940562399913175
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_95
+  - first:
+      213: -4399244987897925283
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_96
+  - first:
+      213: 1336720618396905007
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_97
+  - first:
+      213: 3842750207462830220
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_98
+  - first:
+      213: -4057704982266640770
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_99
+  - first:
+      213: 5378916679614555692
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_100
+  - first:
+      213: 3004350720953459457
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_101
+  - first:
+      213: 5356355193598817215
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_102
+  - first:
+      213: 8729827753401840973
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_103
+  - first:
+      213: -8819421490472743571
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_104
+  - first:
+      213: 730327620388997161
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_105
+  - first:
+      213: 759924315485012277
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_106
+  - first:
+      213: -5882579867051322734
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_107
+  - first:
+      213: -6989445213864992158
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_108
+  - first:
+      213: -3524972973629550458
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_109
+  - first:
+      213: -4446214716667529188
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_110
+  - first:
+      213: 8915569769455974269
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_111
+  - first:
+      213: 6150525125528090488
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_112
+  - first:
+      213: 3242733052165341138
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_113
+  - first:
+      213: -2135951778131706390
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_114
+  - first:
+      213: -4351102770754819671
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_115
+  - first:
+      213: -5310733017968579869
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_116
+  - first:
+      213: -671039569546173406
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_117
+  - first:
+      213: -5208792324462929251
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_118
+  - first:
+      213: 6011932841841093635
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_119
+  - first:
+      213: -4758633660955424990
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_120
+  - first:
+      213: -2516802816141647834
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_121
+  - first:
+      213: 5112681587360846327
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_122
+  - first:
+      213: -338042289342919089
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_123
+  - first:
+      213: 5521963945271196030
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_124
+  - first:
+      213: -409110388004951979
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_125
+  - first:
+      213: -1195636404364890806
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_126
+  - first:
+      213: 1397267203621956805
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_127
+  - first:
+      213: -8096439556869955306
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_128
+  - first:
+      213: -2340256232803064419
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_129
+  - first:
+      213: 6564974042051506480
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_130
+  - first:
+      213: 4412592157819276246
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_131
+  - first:
+      213: 7309935376757752786
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_132
+  - first:
+      213: -6940316871646642560
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_133
+  - first:
+      213: -176155874532332261
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_134
+  - first:
+      213: -2643471899235081671
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_135
+  - first:
+      213: -6170967462793458392
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_136
+  - first:
+      213: 1559776970348787768
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_137
+  - first:
+      213: -4925321021198539688
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_138
+  - first:
+      213: 9219530341217433089
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_139
+  - first:
+      213: -6663446449633771203
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_140
+  - first:
+      213: -6534351182013057389
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_141
+  - first:
+      213: -8379269703561489916
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_142
+  - first:
+      213: 3315035874731612207
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_143
+  - first:
+      213: 1843694352072500011
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_144
+  - first:
+      213: 5800734274877843209
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_145
+  - first:
+      213: -2758804860821641836
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_146
+  - first:
+      213: 5164049054230427674
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_147
+  - first:
+      213: -2523252947596860316
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_148
+  - first:
+      213: 4559738005072209522
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_149
+  - first:
+      213: -2511144161759025630
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_150
+  - first:
+      213: 6920283881166437535
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_151
+  - first:
+      213: 175678850769573069
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_152
+  - first:
+      213: -6191928949891867927
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_153
+  - first:
+      213: 9197030004040917505
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_154
+  - first:
+      213: -4174539968701120830
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_155
+  - first:
+      213: -445459806147742192
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_156
+  - first:
+      213: -8308059040491637824
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_157
+  - first:
+      213: 5488200402202916018
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_158
+  - first:
+      213: -5823251480187282220
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_159
+  - first:
+      213: -796499693406636184
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_160
+  - first:
+      213: 7471553559684686057
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_161
+  - first:
+      213: -173640463461930511
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_162
+  - first:
+      213: -101095169598833690
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_163
+  - first:
+      213: 8513346592854175748
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_164
+  - first:
+      213: -3232156470221979379
+    second: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+      - Puppet Entry Effects_165
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_0
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 407
+        width: 42
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c4417a4048b7560800000000000000
+      internalID: 7312583575483993224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_1
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 374
+        width: 87
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775288ef5ac31c340800000000000000
+      internalID: 4882250154683934071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_2
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 373
+        width: 85
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab59d2aebb55d7d50800000000000000
+      internalID: 6736634883192231354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_3
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 373
+        width: 88
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a50045f8a7b0830800000000000000
+      internalID: 4038456246876002875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_4
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 394
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cf4cd9f3af3cbf0800000000000000
+      internalID: -305125198594245556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_5
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 378
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c6ef53e2e68fa80800000000000000
+      internalID: -8432869157497836498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_6
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 369
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f4cd98554b74410800000000000000
+      internalID: 1461334883583152020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_7
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 411
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d9bdffe9a2d23c0800000000000000
+      internalID: -4382799999975842457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_8
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 371
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca930434a7a38d90800000000000000
+      internalID: -7096644264116643130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_9
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 370
+        width: 68
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a588641b7e8a4cf0800000000000000
+      internalID: -267244568600607328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_10
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 370
+        width: 73
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd662b9f17b90090800000000000000
+      internalID: -8067715911082676775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_11
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 370
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57332ab52f5145b10800000000000000
+      internalID: 1969223067731374965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_12
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 370
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08654a1ade09bab60800000000000000
+      internalID: 7758454133369362048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_13
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 369
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04789eaa033c516e0800000000000000
+      internalID: -1867371856681924800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_14
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 369
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3a6bc0e9c0dbbc0800000000000000
+      internalID: -3765839840454204462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_15
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 369
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d962b21e1fa05760800000000000000
+      internalID: 7444642727740991955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_16
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 370
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408aa5bd092dd75c0800000000000000
+      internalID: -4215982156551641084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_17
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 368
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28a444c88592da80800000000000000
+      internalID: -8443521936725333972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_18
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 369
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688da0cf1ee4e0a90800000000000000
+      internalID: -7345847209691522938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_19
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 369
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1c71d39200a9760800000000000000
+      internalID: 7465279509438644710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_20
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 370
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aff3a6cc11367c80800000000000000
+      internalID: -8325412861486301274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_21
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 368
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a74dab674cc49b70800000000000000
+      internalID: 8904966970339575717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_22
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 369
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5e4743998651dc0800000000000000
+      internalID: -3668911314204039770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_23
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 369
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c47afbe52dc4430800000000000000
+      internalID: 3768618292586433548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_24
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 364
+        width: 50
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f436cf7b1393810800000000000000
+      internalID: 1745480996865920785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_25
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 364
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a672d75482564c0800000000000000
+      internalID: -4294982390710310329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_26
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 364
+        width: 57
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f47e3d12f739b20800000000000000
+      internalID: 3139993148473167644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_27
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 379
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ecbba44c4cb1e140800000000000000
+      internalID: 4747282517980855520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_28
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 370
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07081f10c94753980800000000000000
+      internalID: -8559807303351435152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_29
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 369
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfef4db8eac5c140800000000000000
+      internalID: 4739417283834671056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_30
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 382
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b874cd5e1a145bc10800000000000000
+      internalID: 2068631767448569739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_31
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 380
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d57679cb33cbd550800000000000000
+      internalID: 6186753174673978840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_32
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 365
+        width: 71
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05761dac24f756a20800000000000000
+      internalID: 3054987847088039760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_33
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 365
+        width: 77
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ca8dbfba40ded20800000000000000
+      internalID: 3309306437898382366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_34
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 365
+        width: 80
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c59ef4546985710800000000000000
+      internalID: 1682259685260483624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_35
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 369
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31aa9f4a3c7eae330800000000000000
+      internalID: 3741057267957082643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_36
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 369
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a31690dd4243a610800000000000000
+      internalID: 1631220392017662882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_37
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 368
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a684add7c9f111d0800000000000000
+      internalID: -3381647208366176602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_38
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 369
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3c60f2fe3804dc0800000000000000
+      internalID: -3656777834115447825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_39
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 369
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130c6acdc2fb6aed0800000000000000
+      internalID: -2403023151754198991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_40
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 270
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a24c1639b9408c40800000000000000
+      internalID: 5512487003727086248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_41
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 286
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35c764e9057d0020800000000000000
+      internalID: 2309630869258093886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_42
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 274
+        width: 16
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031569b292e5b2760800000000000000
+      internalID: 7434139140823077168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_43
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 296
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0d2fd708cd4da80800000000000000
+      internalID: -8442880956985847580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_44
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 288
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6878a36757e8f340800000000000000
+      internalID: 4897918957285570667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_45
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 294
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af040e085ea41bcf0800000000000000
+      internalID: -238326955703779078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_46
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 276
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8ac0e031f6880a0800000000000000
+      internalID: -6879126303177660234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_47
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 275
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90ff7e137035a6d0800000000000000
+      internalID: -2979922307444641633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_48
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 283
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6565e4067a7ff8a50800000000000000
+      internalID: 6525706683330483798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_49
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 275
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca302c091eb6c220800000000000000
+      internalID: 2505899257465158350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_50
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 266
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176a186341fca7c90800000000000000
+      internalID: -7171191770913331599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_51
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 266
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7baac9a37773d0760800000000000000
+      internalID: 7425652345827797687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_52
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 268
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c917776bf0ae7170800000000000000
+      internalID: 8178150974984493512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_53
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 273
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda1f76bd25288eb0800000000000000
+      internalID: -4717479731405055267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_54
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 269
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d83a98fbddd2770800000000000000
+      internalID: 8587763879183093024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_55
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 170
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98b6771846495740800000000000000
+      internalID: 5141217725065377949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_56
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 170
+        width: 12
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42780e640c0b4c5a0800000000000000
+      internalID: -6501877622146824412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_57
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 170
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed58bece2eb2f040800000000000000
+      internalID: 4680012071037328871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_58
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 170
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ecf52212b28ee20800000000000000
+      internalID: 3379998941652176422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_59
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 170
+        width: 12
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2724ea1e9e9db180800000000000000
+      internalID: -9097941270325352660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_60
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 170
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf3b0e43438e5540800000000000000
+      internalID: 4998576961523236789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_61
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 166
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2ddc036afe0c120800000000000000
+      internalID: 2432207295842472645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_62
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 189
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bc73722d1059ea0800000000000000
+      internalID: -5866780937467475194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_63
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 209
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44297f3c4ba5d0280800000000000000
+      internalID: -9075497941653286332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_64
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 186
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b092f12f89f75c1d0800000000000000
+      internalID: -3331116054496728821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_65
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 207
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a697633315a8f0260800000000000000
+      internalID: 7066018421723789674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_66
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 187
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fe135e00bf20600800000000000000
+      internalID: 433184495444815653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_67
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 208
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b35c0aa2c0abd850800000000000000
+      internalID: 6402888053174326192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_68
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 163
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff997c7f649c5230800000000000000
+      internalID: 3628938606304403446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_69
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 163
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203ba3ef46cccada0800000000000000
+      internalID: -5932141875019730174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_70
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 174
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ebac724ba7b55e0800000000000000
+      internalID: -1919805901963084258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_71
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 173
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575d2e92120fdbce0800000000000000
+      internalID: -1387689084932926091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_72
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 190
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567dfde8f24cd7c50800000000000000
+      internalID: 6664698732117743461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_73
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 194
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce03c0e75fc5a310800000000000000
+      internalID: 1415765634217873090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_74
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 164
+        width: 50
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4143155382295510800000000000000
+      internalID: 1538298695187120461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_75
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 163
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b6a5893c0d7f070800000000000000
+      internalID: 8140204389988723486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_76
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 175
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5adff12a22c33f0800000000000000
+      internalID: -919822144173660716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_77
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 184
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c345b6e2798c37290800000000000000
+      internalID: -7893745170205944772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_78
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 174
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324aa17652dce1020800000000000000
+      internalID: 2314512819042296867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_79
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 171
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b802c8c62e61890800000000000000
+      internalID: -7487548374621582433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_80
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 172
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a1f6955f4922650800000000000000
+      internalID: 6206687017958316695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_81
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 164
+        width: 58
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8341e9117b5bfac60800000000000000
+      internalID: 7831678074899797048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_82
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 195
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225b7bc7831540770800000000000000
+      internalID: 8576068893472699682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_83
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 170
+        width: 30
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27df584d79d9ad00800000000000000
+      internalID: 984557125665543979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_84
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 170
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe2544e0f2d01c40800000000000000
+      internalID: 5481112678573616887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_85
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 170
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea83cd17a4016200800000000000000
+      internalID: 171423376622193383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_86
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 170
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bc9d44f5f9ed8a0800000000000000
+      internalID: -6278405598982059211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_87
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 163
+        width: 46
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6bd4d514cd4e000800000000000000
+      internalID: 64418467986388657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_88
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 164
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe00e697179ec8460800000000000000
+      internalID: 7245422574110114031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_89
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 164
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd165af6c83610f30800000000000000
+      internalID: 4540019354185851359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_90
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 163
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391ab35d801b91ba0800000000000000
+      internalID: -6117663967310798445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_91
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 163
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7951d7c7970446630800000000000000
+      internalID: 3919328466242966935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_92
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 164
+        width: 44
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc54ff51daa027240800000000000000
+      internalID: 4787901092362929612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_93
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 108
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9e50aed7c894730800000000000000
+      internalID: 3983869817810971076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_94
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 156
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09b056c1b2f69cc0800000000000000
+      internalID: -3704506798115342070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_95
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 139
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d46ed83a4fa50a30800000000000000
+      internalID: 4180940562399913175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_96
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 112
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d513d60edfdb2f2c0800000000000000
+      internalID: -4399244987897925283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_97
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 126
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2eec77f15cfc8210800000000000000
+      internalID: 1336720618396905007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_98
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 124
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80716434f0345530800000000000000
+      internalID: 3842750207462830220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_99
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 123
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e760aa831d220b7c0800000000000000
+      internalID: -4057704982266640770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_100
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 117
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2669dca830c5aa40800000000000000
+      internalID: 5378916679614555692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_101
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 135
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103ae1f101991b920800000000000000
+      internalID: 3004350720953459457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_102
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 119
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3b64d5ba8955a40800000000000000
+      internalID: 5356355193598817215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_103
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 122
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45fcdfc614962970800000000000000
+      internalID: 8729827753401840973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_104
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 129
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d0de7b1ee1b9580800000000000000
+      internalID: -8819421490472743571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_105
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 124
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92841fee915a22a00800000000000000
+      internalID: 730327620388997161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_106
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 127
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5318aa0832bcb8a00800000000000000
+      internalID: 759924315485012277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_107
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 105
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2929a8537c0ec5ea0800000000000000
+      internalID: -5882579867051322734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_108
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 109
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262e5821c90800f90800000000000000
+      internalID: -6989445213864992158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_109
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 108
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68055ffa1c7c41fc0800000000000000
+      internalID: -3524972973629550458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_110
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 106
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18fae1b54fdb42c0800000000000000
+      internalID: -4446214716667529188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_111
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 112
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7772a6f7777abb70800000000000000
+      internalID: 8915569769455974269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_112
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 111
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8777739c30e0b5550800000000000000
+      internalID: 6150525125528090488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_113
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 116
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfbbbbb780800d20800000000000000
+      internalID: 3242733052165341138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_114
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 107
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed781fac239b52e0800000000000000
+      internalID: -2135951778131706390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_115
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 63
+        width: 36
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9e0f74517cd93c0800000000000000
+      internalID: -4351102770754819671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_116
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 62
+        width: 35
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea6b07257c7c46b0800000000000000
+      internalID: -5310733017968579869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_117
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 73
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22428fa111dffa6f0800000000000000
+      internalID: -671039569546173406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_118
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 88
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a1b9f6af6a6b7b0800000000000000
+      internalID: -5208792324462929251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_119
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 89
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c617b211dae6350800000000000000
+      internalID: 6011932841841093635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_120
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 106
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227098ec5efe5fdb0800000000000000
+      internalID: -4758633660955424990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_121
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 107
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620ac2e5c25821dd0800000000000000
+      internalID: -2516802816141647834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_122
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 108
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1d258c0d4e3f640800000000000000
+      internalID: 5112681587360846327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_123
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 89
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ec7a034580f4bf0800000000000000
+      internalID: -338042289342919089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_124
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 95
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79776c93f4f1ac40800000000000000
+      internalID: 5521963945271196030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_125
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 95
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558ea09054c825af0800000000000000
+      internalID: -409110388004951979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_126
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 101
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d2e45660f386fe0800000000000000
+      internalID: -1195636404364890806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_127
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 96
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cca0306e17146310800000000000000
+      internalID: 1397267203621956805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_128
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 94
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611685bae1ba3af80800000000000000
+      internalID: -8096439556869955306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_129
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 104
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9521600b5db58fd0800000000000000
+      internalID: -2340256232803064419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_130
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 104
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031f328cb197b1b50800000000000000
+      internalID: 6564974042051506480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_131
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 63
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db0e79403dac3d30800000000000000
+      internalID: 4412592157819276246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_132
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 62
+        width: 30
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d305b6de7b127560800000000000000
+      internalID: 7309935376757752786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_133
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 108
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ef9dc939a0faf90800000000000000
+      internalID: -6940316871646642560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_134
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 74
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1de6695a2b2e8df0800000000000000
+      internalID: -176155874532332261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_135
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 81
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932ad583050805bd0800000000000000
+      internalID: -2643471899235081671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_136
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 78
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82dc3bba9c15c5aa0800000000000000
+      internalID: -6170967462793458392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_137
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 86
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8387976f3e075a510800000000000000
+      internalID: 1559776970348787768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_138
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 69
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85462be60aeb5abb0800000000000000
+      internalID: -4925321021198539688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_139
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 86
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10673388ff952ff70800000000000000
+      internalID: 9219530341217433089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_140
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 72
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31cdbd22cea683a0800000000000000
+      internalID: -6663446449633771203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_141
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 89
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396357e68325155a0800000000000000
+      internalID: -6534351182013057389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_142
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 81
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4025602999ad6bb80800000000000000
+      internalID: -8379269703561489916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_143
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 83
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28dd03709f510e20800000000000000
+      internalID: 3315035874731612207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_144
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 64
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23eca1be3e169910800000000000000
+      internalID: 1843694352072500011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_145
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 90
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907e682e619508050800000000000000
+      internalID: 5800734274877843209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_146
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 65
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495ea1a8891c6b9d0800000000000000
+      internalID: -2758804860821641836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_147
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 79
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18b81821436aa740800000000000000
+      internalID: 5164049054230427674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_148
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 64
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464280c10da9bfcd0800000000000000
+      internalID: -2523252947596860316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_149
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 90
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2766d2d9e81774f30800000000000000
+      internalID: 4559738005072209522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_150
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 65
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226ae8280bf962dd0800000000000000
+      internalID: -2511144161759025630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_151
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 79
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c79c15689c90060800000000000000
+      internalID: 6920283881166437535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_152
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 67
+        width: 49
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc45ba6ebf2207200800000000000000
+      internalID: 175678850769573069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_153
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 79
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eadc332d69d11aa0800000000000000
+      internalID: -6191928949891867927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_154
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 73
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102e77b8f0a62af70800000000000000
+      internalID: 9197030004040917505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_155
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 67
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce36e0240e0116c0800000000000000
+      internalID: -4174539968701120830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_156
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 65
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01679dc9aa861d9f0800000000000000
+      internalID: -445459806147742192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_157
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 67
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3f5861258d3bc80800000000000000
+      internalID: -8308059040491637824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_158
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 67
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4f57520310a2c40800000000000000
+      internalID: 5488200402202916018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_159
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 3
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc5ba5b1a7af2fa0800000000000000
+      internalID: -5823251480187282220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_160
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 13
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8673ac6bfb342f4f0800000000000000
+      internalID: -796499693406636184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_161
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 22
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0af45606a40b760800000000000000
+      internalID: 7471553559684686057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_162
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 36
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9a7b02bea179df0800000000000000
+      internalID: -173640463461930511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_163
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 34
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebbd879a76d89ef0800000000000000
+      internalID: -101095169598833690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_164
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 2
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400fadcde9b752670800000000000000
+      internalID: 8513346592854175748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous
+        - Puppet Entry Effects_165
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 3
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0140f5a0d21523d0800000000000000
+      internalID: -3232156470221979379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_0: 7312583575483993224
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_1: 4882250154683934071
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_10: -8067715911082676775
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_100: 5378916679614555692
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_101: 3004350720953459457
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_102: 5356355193598817215
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_103: 8729827753401840973
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_104: -8819421490472743571
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_105: 730327620388997161
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_106: 759924315485012277
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_107: -5882579867051322734
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_108: -6989445213864992158
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_109: -3524972973629550458
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_11: 1969223067731374965
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_110: -4446214716667529188
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_111: 8915569769455974269
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_112: 6150525125528090488
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_113: 3242733052165341138
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_114: -2135951778131706390
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_115: -4351102770754819671
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_116: -5310733017968579869
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_117: -671039569546173406
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_118: -5208792324462929251
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_119: 6011932841841093635
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_12: 7758454133369362048
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_120: -4758633660955424990
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_121: -2516802816141647834
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_122: 5112681587360846327
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_123: -338042289342919089
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_124: 5521963945271196030
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_125: -409110388004951979
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_126: -1195636404364890806
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_127: 1397267203621956805
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_128: -8096439556869955306
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_129: -2340256232803064419
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_13: -1867371856681924800
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_130: 6564974042051506480
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_131: 4412592157819276246
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_132: 7309935376757752786
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_133: -6940316871646642560
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_134: -176155874532332261
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_135: -2643471899235081671
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_136: -6170967462793458392
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_137: 1559776970348787768
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_138: -4925321021198539688
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_139: 9219530341217433089
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_14: -3765839840454204462
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_140: -6663446449633771203
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_141: -6534351182013057389
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_142: -8379269703561489916
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_143: 3315035874731612207
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_144: 1843694352072500011
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_145: 5800734274877843209
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_146: -2758804860821641836
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_147: 5164049054230427674
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_148: -2523252947596860316
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_149: 4559738005072209522
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_15: 7444642727740991955
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_150: -2511144161759025630
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_151: 6920283881166437535
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_152: 175678850769573069
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_153: -6191928949891867927
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_154: 9197030004040917505
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_155: -4174539968701120830
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_156: -445459806147742192
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_157: -8308059040491637824
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_158: 5488200402202916018
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_159: -5823251480187282220
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_16: -4215982156551641084
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_160: -796499693406636184
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_161: 7471553559684686057
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_162: -173640463461930511
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_163: -101095169598833690
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_164: 8513346592854175748
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_165: -3232156470221979379
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_17: -8443521936725333972
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_18: -7345847209691522938
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_19: 7465279509438644710
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_2: 6736634883192231354
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_20: -8325412861486301274
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_21: 8904966970339575717
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_22: -3668911314204039770
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_23: 3768618292586433548
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_24: 1745480996865920785
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_25: -4294982390710310329
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_26: 3139993148473167644
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_27: 4747282517980855520
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_28: -8559807303351435152
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_29: 4739417283834671056
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_3: 4038456246876002875
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_30: 2068631767448569739
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_31: 6186753174673978840
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_32: 3054987847088039760
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_33: 3309306437898382366
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_34: 1682259685260483624
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_35: 3741057267957082643
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_36: 1631220392017662882
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_37: -3381647208366176602
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_38: -3656777834115447825
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_39: -2403023151754198991
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_4: -305125198594245556
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_40: 5512487003727086248
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_41: 2309630869258093886
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_42: 7434139140823077168
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_43: -8442880956985847580
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_44: 4897918957285570667
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_45: -238326955703779078
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_46: -6879126303177660234
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_47: -2979922307444641633
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_48: 6525706683330483798
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_49: 2505899257465158350
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_5: -8432869157497836498
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_50: -7171191770913331599
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_51: 7425652345827797687
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_52: 8178150974984493512
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_53: -4717479731405055267
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_54: 8587763879183093024
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_55: 5141217725065377949
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_56: -6501877622146824412
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_57: 4680012071037328871
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_58: 3379998941652176422
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_59: -9097941270325352660
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_6: 1461334883583152020
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_60: 4998576961523236789
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_61: 2432207295842472645
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_62: -5866780937467475194
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_63: -9075497941653286332
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_64: -3331116054496728821
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_65: 7066018421723789674
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_66: 433184495444815653
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_67: 6402888053174326192
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_68: 3628938606304403446
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_69: -5932141875019730174
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_7: -4382799999975842457
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_70: -1919805901963084258
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_71: -1387689084932926091
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_72: 6664698732117743461
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_73: 1415765634217873090
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_74: 1538298695187120461
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_75: 8140204389988723486
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_76: -919822144173660716
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_77: -7893745170205944772
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_78: 2314512819042296867
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_79: -7487548374621582433
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_8: -7096644264116643130
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_80: 6206687017958316695
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_81: 7831678074899797048
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_82: 8576068893472699682
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_83: 984557125665543979
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_84: 5481112678573616887
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_85: 171423376622193383
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_86: -6278405598982059211
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_87: 64418467986388657
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_88: 7245422574110114031
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_89: 4540019354185851359
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_9: -267244568600607328
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_90: -6117663967310798445
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_91: 3919328466242966935
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_92: 4787901092362929612
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_93: 3983869817810971076
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_94: -3704506798115342070
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_95: 4180940562399913175
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_96: -4399244987897925283
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_97: 1336720618396905007
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_98: 3842750207462830220
+      PC _ Computer - Touhou Puppet Dance Performance (Touhoumon) - Miscellaneous - Puppet Entry Effects_99: -4057704982266640770
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
